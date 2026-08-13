@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title> For My Special Kiddo </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background stars will be created by JavaScript -->
+
+    <main class="universe">
+
+        <div class="intro">
+
+            <p class="small-text">
+                SIDHARTHRAWAT888 
+            </p>
+
+            <h1>
+                for akki ka lucky 
+            </h1>
+
+        </div>
+
+
+        <!-- Special stars -->
+
+        <button class="star star-1"
+                onclick="showMessage(1)">
+            ✦
+        </button>
+
+        <button class="star star-2"
+                onclick="showMessage(2)">
+            ✦
+        </button>
+
+        <button class="star star-3"
+                onclick="showMessage(3)">
+            ✦
+        </button>
+
+        <button class="star special-star"
+                onclick="showMessage(4)">
+            ★
+        </button>
+
+
+        <!-- Message popup -->
+
+        <div id="messageBox" class="message-box">
+
+            <button class="close"
+                    onclick="closeMessage()">
+                ×
+            </button>
+
+            <div id="messageContent"></div>
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+<main class="universe"></main>
+<div class="flower-garden">
+
+    <!-- Flower 1 -->
+    <svg class="flower flower-one"
+         viewBox="0 0 300 500"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+
+            <!-- Petal gradient -->
+            <radialGradient id="petalGradient1"
+                            cx="50%"
+                            cy="40%"
+                            r="70%">
+
+                <stop offset="0%"
+                      stop-color="#fff4fb"/>
+
+                <stop offset="35%"
+                      stop-color="#ffb7d8"/>
+
+                <stop offset="75%"
+                      stop-color="#e85d9e"/>
+
+                <stop offset="100%"
+                      stop-color="#a92f70"/>
+
+            </radialGradient>
+
+
+            <!-- Center gradient -->
+            <radialGradient id="centerGradient1">
+
+                <stop offset="0%"
+                      stop-color="#fff8a6"/>
+
+                <stop offset="50%"
+                      stop-color="#ffc83d"/>
+
+                <stop offset="100%"
+                      stop-color="#d98500"/>
+
+            </radialGradient>
+
+
+            <!-- Glow -->
+            <filter id="flowerGlow1">
+
+                <feGaussianBlur
+                    stdDeviation="5"
+                    result="blur"/>
+
+                <feMerge>
+
+                    <feMergeNode
+                        in="blur"/>
+
+                    <feMergeNode
+                        in="SourceGraphic"/>
+
+                </feMerge>
+
+            </filter>
+
+        </defs>
+
+
+        <!-- STEM -->
+
+        <path
+            class="stem"
+            d="M150 500
+               C145 430 160 350 150 280
+               C145 245 150 215 150 190"
+
+            fill="none"
+            stroke="#477a54"
+            stroke-width="9"
+            stroke-linecap="round"/>
+
+
+        <!-- LEFT LEAF -->
+
+        <path
+            class="leaf leaf-left"
+            d="M151 390
+               C110 370 70 380 45 350
+               C90 345 130 355 151 380
+               Z"
+
+            fill="#4d9b62"/>
+
+
+        <!-- RIGHT LEAF -->
+
+        <path
+            class="leaf leaf-right"
+            d="M150 330
+               C190 300 225 310 250 280
+               C210 275 175 290 150 315
+               Z"
+
+            fill="#397d4d"/>
+
+
+        <!-- FLOWER -->
+
+        <g class="flower-head"
+           filter="url(#flowerGlow1)">
+
+
+            <!-- Back petals -->
+
+            <path
+                class="petal petal-1"
+                d="M150 190
+                   C110 165 75 130 85 80
+                   C95 35 135 55 150 95
+                   C165 55 205 35 215 80
+                   C225 130 190 165 150 190
+                   Z"
+
+                fill="url(#petalGradient1)"/>
+
+
+            <!-- Left petal -->
+
+            <path
+                class="petal petal-2"
+                d="M150 190
+                   C110 180 55 175 40 135
+                   C25 95 60 70 95 95
+                   C125 115 140 155 150 190
+                   Z"
+
+                fill="url(#petalGradient1)"/>
+
+
+            <!-- Right petal -->
+
+            <path
+                class="petal petal-3"
+                d="M150 190
+                   C190 180 245 175 260 135
+                   C275 95 240 70 205 95
+                   C175 115 160 155 150 190
+                   Z"
+
+                fill="url(#petalGradient1)"/>
+
+
+            <!-- Bottom-left petal -->
+
+            <path
+                class="petal petal-4"
+                d="M150 190
+                   C120 200 80 225 65 195
+                   C45 155 75 130 110 145
+                   C135 155 145 175 150 190
+                   Z"
+
+                fill="url(#petalGradient1)"/>
+
+
+            <!-- Bottom-right petal -->
+
+            <path
+                class="petal petal-5"
+                d="M150 190
+                   C180 200 220 225 235 195
+                   C255 155 225 130 190 145
+                   C165 155 155 175 150 190
+                   Z"
+
+                fill="url(#petalGradient1)"/>
+
+
+            <!-- Center -->
+
+            <circle
+                class="flower-center"
+                cx="150"
+                cy="185"
+                r="30"
+                fill="url(#centerGradient1)"/>
+
+
+            <!-- Center details -->
+
+            <circle
+                cx="135"
+                cy="175"
+                r="4"
+                fill="#fff5a0"/>
+
+            <circle
+                cx="165"
+                cy="175"
+                r="4"
+                fill="#fff5a0"/>
+
+            <circle
+                cx="140"
+                cy="195"
+                r="4"
+                fill="#fff5a0"/>
+
+            <circle
+                cx="160"
+                cy="195"
+                r="4"
+                fill="#fff5a0"/>
+
+            <circle
+                cx="150"
+                cy="185"
+                r="6"
+                fill="#fffbd1"/>
+
+        </g>
+
+    </svg>
+
+
+    <!-- Flower 2 -->
+
+    <svg class="flower flower-two"
+         viewBox="0 0 300 500"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+
+            <radialGradient id="petalGradient2">
+
+                <stop offset="0%"
+                      stop-color="#fff"/>
+
+                <stop offset="35%"
+                      stop-color="#b8e5ff"/>
+
+                <stop offset="75%"
+                      stop-color="#6db8ed"/>
+
+                <stop offset="100%"
+                      stop-color="#3473b5"/>
+
+            </radialGradient>
+
+        </defs>
+
+
+        <!-- Stem -->
+
+        <path
+            class="stem"
+            d="M150 500
+               C155 420 135 350 150 280
+               C155 245 150 215 150 190"
+
+            fill="none"
+            stroke="#477a54"
+            stroke-width="9"
+            stroke-linecap="round"/>
+
+
+        <!-- Leaves -->
+
+        <path
+            class="leaf"
+            d="M150 380
+               C110 350 75 365 50 335
+               C95 330 130 345 150 365
+               Z"
+
+            fill="#4d9b62"/>
+
+
+        <path
+            class="leaf"
+            d="M150 320
+               C190 290 220 300 250 270
+               C210 270 175 285 150 305
+               Z"
+
+            fill="#397d4d"/>
+
+
+        <!-- Flower head -->
+
+        <g class="flower-head flower-blue">
+
+            <path
+                class="petal"
+                d="M150 190
+                   C110 160 90 105 115 65
+                   C135 35 150 65 150 110
+                   C150 65 165 35 185 65
+                   C210 105 190 160 150 190
+                   Z"
+
+                fill="url(#petalGradient2)"/>
+
+
+            <path
+                class="petal"
+                d="M150 190
+                   C105 180 55 145 55 110
+                   C55 75 95 75 120 110
+                   C140 135 145 165 150 190
+                   Z"
+
+                fill="url(#petalGradient2)"/>
+
+
+            <path
+                class="petal"
+                d="M150 190
+                   C195 180 245 145 245 110
+                   C245 75 205 75 180 110
+                   C160 135 155 165 150 190
+                   Z"
+
+                fill="url(#petalGradient2)"/>
+
+
+            <path
+                class="petal"
+                d="M150 190
+                   C120 205 90 215 75 185
+                   C60 155 90 135 120 150
+                   C140 160 145 180 150 190
+                   Z"
+
+                fill="url(#petalGradient2)"/>
+
+
+            <path
+                class="petal"
+                d="M150 190
+                   C180 205 210 215 225 185
+                   C240 155 210 135 180 150
+                   C160 160 155 180 150 190
+                   Z"
+
+                fill="url(#petalGradient2)"/>
+
+
+            <circle
+                cx="150"
+                cy="185"
+                r="28"
+                fill="#f7d85c"/>
+
+        </g>
+
+    </svg>
+
+</div>
+
+<div class="music-player">
+
+    <div class="music-icon">
+        🎵
+    </div>
+
+    <h3>Our Song</h3>
+
+    <p>ye mera fav song hai toh tera bhi hua.</p>
+
+    <button onclick="toggleMusic()" id="musicButton">
+        ▶ PLAY
+    </button>
+
+  <audio id="song" controls>
+    <source src="music/oursong.mp3" type="audio/mpeg">
+</audio>
+
+</div>
